@@ -13,11 +13,11 @@ You do not need to clone or build this repository. Install [Desert-Ant-Labs/dese
 
 ## Release assets
 
-Each GitHub Release has the archives below with `checksums.sha256`. They are not checked into git:
+Precompiled archives are attached to each GitHub Release alongside `checksums.sha256` and are not checked into git:
 
 - **macOS on Apple silicon:** `antstride-darwin-arm64.tar.gz` for macOS 14 and later
 - **Linux:** `antstride-linux-x86_64.tar.gz` and `antstride-linux-arm64.tar.gz` for glibc 2.35 and later
-- **Windows:** `antstride-windows-x86_64.zip`
+- **Windows:** `antstride-windows-x86_64.zip`, which the Windows version of the command line tool does not use yet
 
 Each archive holds the library, its C header, and the license.
 
