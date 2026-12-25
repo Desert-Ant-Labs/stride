@@ -2,7 +2,7 @@
 
 Precompiled, SHA-256-verified releases of the Ant Stride library, which the [Desert Ant Labs](https://desertant.com) command line tool uses to work on your files with local language models.
 
-You do not need to clone or build this repository. Install [Desert-Ant-Labs/desert-ant-cli](https://github.com/Desert-Ant-Labs/desert-ant-cli), and the matching library comes with it.
+You do not need to clone or build this repository. Install [Desert-Ant-Labs/desert-ant-cli](https://github.com/Desert-Ant-Labs/desert-ant-cli). The matching library comes with version 1.4.0 and later.
 
 ## Start here
 
