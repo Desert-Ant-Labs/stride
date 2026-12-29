@@ -17,7 +17,7 @@ Precompiled archives are attached to each GitHub Release alongside `checksums.sh
 
 - **macOS on Apple silicon:** `antstride-darwin-arm64.tar.gz` for macOS 14 and later
 - **Linux:** `antstride-linux-x86_64.tar.gz` and `antstride-linux-arm64.tar.gz` for glibc 2.35 and later
-- **Windows:** `antstride-windows-x86_64.zip`, which the Windows version of the command line tool does not use yet
+- **Windows:** `antstride-windows-x86_64.zip`
 
 Each archive holds the library, its C header, and the license.
 
